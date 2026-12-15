@@ -2,8 +2,6 @@
 
 A Streamlit application that lets a user upload a text-based PDF, retrieves relevant passages with sentence embeddings and FAISS, and generates a context-grounded answer using a locally running Ollama model.
 
-> **Portfolio note:** This repository is an adapted and maintained version of an instructor-provided classroom project. It is presented as a learning and portfolio project, not as wholly original work. See [Credits](#credits).
-
 ## Features
 
 - Upload a PDF through a Streamlit interface.
