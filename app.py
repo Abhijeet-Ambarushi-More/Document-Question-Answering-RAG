@@ -1,9 +1,6 @@
 """Document Question Answering System using Retrieval-Augmented Generation.
 
 Maintainer: Abhijeet More
-
-This portfolio version is an adaptation of an instructor-provided classroom
-project. See the Credits section in README.md for attribution.
 """
 
 import os
