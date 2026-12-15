@@ -132,10 +132,6 @@ You can copy `.env.example` as a reference, but this application does not automa
 - Large PDFs and models may require substantial RAM and disk space.
 - The project has not yet been validated on every operating system or Python version. Please test it in your own environment before relying on it.
 
-## Credits
-
-This project was developed as part of Python Automation and Machine Learning classroom training at Marvellous Infosystems. The initial classroom project materials and instructional guidance were provided by **Piyush Manohar Khairnar**. This repository contains subsequent cleanup, adaptation, documentation, and maintenance for a personal learning portfolio.
-
 ## Maintainer
 
 Abhijeet More
